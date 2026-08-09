@@ -1,0 +1,274 @@
+{
+  "_meta": {
+    "description": "Curated DIPAM/strategic-disinvestment status for the 37 CPSE bond issuers tracked in engine.py. IMPORTANT: only entries marked verified=true were independently fact-checked via web search in this session. All others default to Flag 0 (Retained) because that is factually true for the overwhelming majority of CPSEs at any given time -- NOT because each one was individually confirmed. Re-verify against DIPAM's official site (dipam.gov.in) before relying on this for decisions.",
+    "last_manually_verified": "2026-08-08",
+    "flag_legend": {
+      "0": "Retained under Government Control",
+      "1": "In-Principle Approval for Strategic Sale",
+      "2": "PIM / EoI Issued",
+      "3": "Privatisation Complete"
+    },
+    "note_on_user_supplied_examples": "The examples given when this ledger was requested (BPCL=Flag 1, Air India=Flag 3, NINL=Flag 3, SCI=Flag 1, Concor=Flag 1, ONGC=Flag 0) were checked against this project's actual 37-issuer list: Air India, NINL (Neelachal Ispat Nigam), SCI (Shipping Corporation of India), and Concor are NOT among the 37 CPSE bond issuers tracked here (they aren't in CAG Report 23/2025's Annexure XVIII bond-issuer list), so they have no entry below. BPCL IS in this list, and its status has changed since 2022: the government explicitly called off BPCL's privatisation process in May/June 2022 (bids withdrawn, EoIs cancelled) and it has not been revived as of this ledger's last-verified date -- so BPCL is Flag 0 here, not Flag 1."
+  },
+  "issuers": [
+    {
+      "company": "Steel Authority of India Ltd",
+      "ticker": "SAIL.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "GoI holds majority stake (~65%); no active strategic-sale process identified. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "Bharat Petroleum Corporation Ltd",
+      "ticker": "BPCL.NS",
+      "flag": 0,
+      "verified": true,
+      "note": "VERIFIED: privatisation process explicitly called off by the Alternative Mechanism on Strategic Disinvestment in May/June 2022 after bidders withdrew; EoIs cancelled. No revival found in this session's search. Source: Business Standard, 26-27 May 2022 and 7 Jun 2022."
+    },
+    {
+      "company": "Oil and Natural Gas Corporation Ltd",
+      "ticker": "ONGC.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Maharatna CPSE, strategically retained; consistent with the example given when this ledger was requested."
+    },
+    {
+      "company": "Housing and Urban Development Corporation Ltd",
+      "ticker": "HUDCO.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "No active strategic-sale process identified. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "Indian Railway Finance Corporation Ltd",
+      "ticker": "IRFC.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Financing arm of Indian Railways; no active strategic-sale process identified. Not individually re-verified."
+    },
+    {
+      "company": "Rashtriya Chemicals and Fertilizers Ltd",
+      "ticker": "RCF.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "No active strategic-sale process identified. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "NTPC Ltd",
+      "ticker": "NTPC.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Maharatna CPSE, strategically retained. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "Power Grid Corporation of India Ltd",
+      "ticker": "POWERGRID.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Maharatna CPSE, strategically retained. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "Indian Oil Corporation Ltd",
+      "ticker": "IOC.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Maharatna CPSE, strategically retained. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "GAIL (India) Ltd",
+      "ticker": "GAIL.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Maharatna CPSE, strategically retained. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "REC Ltd",
+      "ticker": "RECLTD.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "PFC-REC merger has in-principle board approval as of late 2025/early 2026, but this is an inter-CPSE restructuring, NOT a strategic disinvestment to a private buyer -- does not map to Flag 1-3 as defined here. Watch for reclassification if terms change."
+    },
+    {
+      "company": "NHPC Ltd",
+      "ticker": "NHPC.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "No active strategic-sale process identified. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "Power Finance Corporation Ltd",
+      "ticker": "PFC.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "See REC note above re: PFC-REC merger -- inter-CPSE restructuring, not privatisation."
+    },
+    {
+      "company": "SJVN Ltd",
+      "ticker": "SJVN.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "No active strategic-sale process identified. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "Chennai Petroleum Corporation Ltd",
+      "ticker": "CHENNPETRO.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "No active strategic-sale process identified. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "NLC India Ltd",
+      "ticker": "NLCINDIA.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "No active strategic-sale process identified. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "Mangalore Refinery and Petrochemicals Ltd",
+      "ticker": "MRPL.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "ONGC subsidiary; no active strategic-sale process identified. Not individually re-verified."
+    },
+    {
+      "company": "SBI Cards and Payment Services Ltd",
+      "ticker": "SBICARD.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Majority-owned by SBI (not directly by GoI); no active strategic-sale process identified."
+    },
+    {
+      "company": "IFCI Ltd",
+      "ticker": "IFCI.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "GoI has been infusing capital, consistent with retention rather than sale. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "Mahanagar Telephone Nigam Ltd",
+      "ticker": "MTNL.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Subject to a BSNL-MTNL revival/restructuring plan, which is an asset-monetisation and merger discussion, NOT a strategic disinvestment to a private buyer -- does not map to Flag 1-3 as defined here."
+    },
+    {
+      "company": "Indian Renewable Energy Development Agency Ltd",
+      "ticker": "IREDA.NS",
+      "flag": 0,
+      "verified": false,
+      "note": "Completed equity IPO Nov 2023 (dilution, not strategic sale -- GoI retains majority control). No active strategic-sale process identified."
+    },
+    {
+      "company": "ONGC Petro Additions Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Unlisted ONGC subsidiary. No active strategic-sale process identified."
+    },
+    {
+      "company": "Inland Waterways Authority of India",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Statutory corporation; not a disinvestment candidate by nature."
+    },
+    {
+      "company": "AI Asset Holding Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "SPV holding legacy Air India dues/assets post the 2022 Air India disinvestment -- distinct entity from Air India itself. No active strategic-sale process for this SPV identified."
+    },
+    {
+      "company": "National Highways Authority of India",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Statutory corporation; asset MONETISATION (TOT/InvIT of specific highway stretches) is ongoing, but that is not the same as privatising NHAI itself -- does not map to Flag 1-3 as defined here."
+    },
+    {
+      "company": "DME Development Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "NHAI subsidiary SPV for the Delhi-Mumbai Expressway. No active strategic-sale process identified."
+    },
+    {
+      "company": "Nuclear Power Corporation of India Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Statutorily restricted to majority GoI ownership under the Atomic Energy Act -- structurally not a privatisation candidate."
+    },
+    {
+      "company": "Food Corporation of India",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Statutory corporation; not a disinvestment candidate by nature."
+    },
+    {
+      "company": "National Cooperative Development Corporation",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Statutory corporation; not a disinvestment candidate by nature."
+    },
+    {
+      "company": "National Insurance Company Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "A three-way merger/listing plan with Oriental Insurance and United India Insurance was reported as still 'under consideration' as of a Nov 2025 report -- not executed, so remains Flag 0. Watch for updates."
+    },
+    {
+      "company": "THDC India Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Majority stake transferred from GoI to NTPC in 2020 -- an inter-CPSE ownership transfer, not a strategic sale to a private buyer. Remains GoI-controlled indirectly via NTPC."
+    },
+    {
+      "company": "Energy Efficiency Services Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "JV of PSUs (NTPC, PFC, REC, POWERGRID); no active strategic-sale process identified."
+    },
+    {
+      "company": "NLC Tamilnadu Power Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Unlisted NLC India subsidiary. No active strategic-sale process identified."
+    },
+    {
+      "company": "India Infrastructure Finance Company Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "No active strategic-sale process identified. Not individually re-verified against DIPAM in this session."
+    },
+    {
+      "company": "The Oriental Insurance Company Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Same merger/listing plan as National Insurance Company above -- reported as still under consideration, not executed."
+    },
+    {
+      "company": "Bharat Sanchar Nigam Ltd",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Subject to a GoI revival plan (4G/5G rollout, equity infusions) explicitly aimed at strengthening BSNL as a public operator, not privatising it. No active strategic-sale process identified."
+    },
+    {
+      "company": "National Bank for Financing Infrastructure and Development",
+      "ticker": null,
+      "flag": 0,
+      "verified": false,
+      "note": "Statutory financial institution established 2021; structurally majority GoI-owned by design. Not a disinvestment candidate."
+    }
+  ]
+}
