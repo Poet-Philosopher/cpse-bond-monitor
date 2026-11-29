@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "description": "A CURATED SAMPLE of real, recently-reported CPSE bond/NCD issuances, NOT a live feed from NSE-EBP or BSE-BOND. Each entry is individually sourced and dated below. This file will go stale — it is a starting structure to replace the random mock generator, not a substitute for a real EBP/BSE-BOND API integration. Verify against nseindia.com/nse-electronic-book-platform or bseindia.com before relying on this for trading or investment decisions.",
+    "last_manually_verified": "2026-08-08",
+    "coverage_note": "Only entries with a real, checkable news source are included. Most CPSE bond issuers in engine.py's master list have NO entry here because no recent, specific issuance could be independently verified in this session — that is a coverage gap, not a signal that they have no bond activity."
+  },
+  "issuances": [
+    {
+      "cpse_issuer": "Power Finance Corporation Ltd",
+      "ticker": "PFC.NS",
+      "proposed_issue_size_cr": 5000,
+      "tenor_years": [5, 10, 15],
+      "coupon_bidding_date": "2026-01-16",
+      "closing_date": "2026-01-30",
+      "rating_agency": "CRISIL AAA / CARE AAA / ICRA AAA",
+      "rationale_summary": "PFC's third public NCD issue (its first PSU zero-coupon public bond option), base size Rs 500 cr with greenshoe up to Rs 5,000 cr. Ratings reaffirmed AAA/Stable across all three agencies, citing PFC's sovereign ownership (~56% GoI stake), role as nodal financing agency for the power sector, and a Rs 11.5 lakh crore aggregate loan book (Group level) as of Dec 2025.",
+      "source": "Business Standard, 15 Jan 2026 (\"PFC launches third public NCD issue, eyes Rs 5,000 crore fundraising\"); rating rationale corroborated by IndiaBonds-hosted CRISIL/CARE/ICRA rating letters dated Mar 2025, revalidated Jan 2026 for FY26 borrowing programme up to Rs 1,15,000 cr."
+    },
+    {
+      "cpse_issuer": "Housing and Urban Development Corporation Ltd",
+      "ticker": "HUDCO.NS",
+      "proposed_issue_size_cr": null,
+      "tenor_years": [],
+      "coupon_bidding_date": null,
+      "closing_date": null,
+      "rating_agency": "CARE AAA (per ICRA/CARE rating-reaffirmation rationale dated 13 May 2026, which reaffirmed and withdrew ratings on a Rs 3,000 cr long-term borrowing programme with no amount outstanding)",
+      "rationale_summary": "HUDCO carries AAA ratings across agencies, reflecting majority GoI ownership and its role as nodal agency for GoI housing/urban-infrastructure policy — 98.3% of its loan book was to the government sector as of Dec 2024, with 92% government-guaranteed. NO specific current tranche size, coupon, or bidding date was independently verified in this session — the earlier version of this entry stated a Rs 4,809 cr issue size that did not match its own cited source and has been removed rather than left in place. Populate this entry from HUDCO's actual FY26 issuance calendar (hudco.org.in) or NSE-EBP before use.",
+      "source": "ICRA rating-rationale document dated 13 May 2026 (general creditworthiness/ownership facts only — NOT a specific issuance)."
+    },
+    {
+      "cpse_issuer": "Indian Railway Finance Corporation Ltd",
+      "ticker": "IRFC.NS",
+      "proposed_issue_size_cr": 2780,
+      "tenor_years": [10],
+      "coupon_bidding_date": "2025-01-15",
+      "closing_date": null,
+      "rating_agency": "CRISIL AAA / CARE AAA / ICRA AAA",
+      "rationale_summary": "IRFC raised Rs 2,780 cr via 10-year bonds at a cut-off rate of 7.25%, against a targeted Rs 3,000 cr (base Rs 500 cr + greenshoe Rs 2,500 cr); received bids worth Rs 6,030 cr but retained less than the full issue size. AAA rating reflects 100% GoI ownership and IRFC's role as the dedicated financing arm for Indian Railways rolling stock via a lease-back structure.",
+      "source": "Business Standard, 15 Jan 2025 (\"IRFC raises Rs 2,780 crore at 7.25% for 10-year bonds\")."
+    },
+    {
+      "cpse_issuer": "REC Ltd",
+      "ticker": "RECLTD.NS",
+      "proposed_issue_size_cr": 1000,
+      "tenor_years": [],
+      "coupon_bidding_date": "2026-03-31",
+      "closing_date": null,
+      "rating_agency": "CARE AAA (Stable) / CRISIL AAA (Stable) / ICRA AAA (Stable)",
+      "rationale_summary": "REC Section 85 Bonds, base issue size Rs 1,000 cr with greenshoe option, issued within REC's shelf limit of Rs 10,000 cr and an overall FY26 borrowing programme validated up to Rs 1,15,000 cr (letter dated 26 Mar 2025, revalidated 2 Jan 2026). Ratings reflect REC's sovereign ownership and dominant position in power-sector financing.",
+      "source": "REC Information Memorandum, Section 85 Bonds Series XX, dated 31 Mar 2026 (recindia.nic.in)."
+    },
+    {
+      "cpse_issuer": "REC Ltd",
+      "ticker": "RECLTD.NS",
+      "proposed_issue_size_cr": 5000,
+      "tenor_years": [],
+      "coupon_bidding_date": "2024-09-02",
+      "closing_date": null,
+      "rating_agency": "CARE AAA / CRISIL AAA / ICRA AAA / India Ratings AAA",
+      "rationale_summary": "REC's first CBDT-notified zero-coupon bond (ZCB) issuance since FY11, base size Rs 1,000 cr with a Rs 4,000 cr greenshoe, at an effective yield of 6.25%. Oversubscribed ~7x against issue size (bids worth Rs 33,670 cr against the Rs 1,000 cr base). Listed on both BSE and NSE.",
+      "source": "Business Standard, 30 Sep 2024 (\"REC's deep-discount zero-coupon bond issuance receives strong demand\")."
+    }
+  ]
+}

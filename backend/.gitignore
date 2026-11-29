@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local Database (Do not push user interaction logs to public GitHub)
+*.db
+*.sqlite3
+
+# OS Files
+.DS_Store
