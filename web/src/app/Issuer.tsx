@@ -158,6 +158,8 @@ export default function Issuer({ company, setCompany }: { company: string; setCo
 function ZScore({ d }: { d: Detail }) {
   const z = d.z_score
   const pos = z == null ? 0 : Math.min(Math.max(z / 5, 0), 1) * 100
+  const disagrees = z != null && ((d.risk === 'Low Risk' && z < 2.6) || (d.risk === 'High Risk' && z > 2.6))
+  const wcNegative = (d.z_inputs?.working_capital ?? 0) < 0
   return (
     <div className="zscale">
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
@@ -171,6 +173,12 @@ function ZScore({ d }: { d: Detail }) {
           <div style={{ fontSize: 13, color: 'var(--ink-2)' }}>
             {d.z_zone}{d.z_source === 'audit log' ? ' · last logged value, live components unavailable' : ''}
           </div>
+          {disagrees && (
+            <p className="label" style={{ lineHeight: '20px' }}>
+              The Z-Score and the model disagree here.
+              {wcNegative ? ' Working capital is negative, which carries the largest weight in the formula and pulls the score down. Negative working capital is common in utilities and infrastructure, so read the Z-Score with caution for this issuer.' : ' Treat the Z-Score as one input alongside the model and the agency rating.'}
+            </p>
+          )}
         </>
       ) : (
         <p className="label" style={{ lineHeight: '20px' }}>
