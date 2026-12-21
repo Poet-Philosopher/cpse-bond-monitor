@@ -157,6 +157,12 @@ def calibration_rows() -> list[dict]:
 
 
 # ---------------------------------------------------------------- API
+@app.api_route("/healthz", methods=["GET", "HEAD"])
+def healthz():
+    """Cheap liveness check for Render and uptime monitors (many of them send HEAD)."""
+    return {"status": "ok"}
+
+
 @app.get("/api/meta")
 def meta():
     cal = calibration_rows()
